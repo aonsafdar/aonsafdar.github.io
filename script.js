@@ -10,11 +10,13 @@
     return root.getAttribute("data-theme") === "dark" ? "dark" : "light";
   }
 
-  function applyTheme(theme) {
+  function applyTheme(theme, persist) {
     root.setAttribute("data-theme", theme);
-    try {
-      localStorage.setItem("theme", theme);
-    } catch (e) {}
+    if (persist) {
+      try {
+        localStorage.setItem("theme", theme);
+      } catch (e) {}
+    }
     if (themeToggle) {
       themeToggle.setAttribute(
         "aria-label",
@@ -23,11 +25,11 @@
     }
   }
 
-  applyTheme(currentTheme());
+  applyTheme(currentTheme(), false);
 
   if (themeToggle) {
     themeToggle.addEventListener("click", function () {
-      applyTheme(currentTheme() === "dark" ? "light" : "dark");
+      applyTheme(currentTheme() === "dark" ? "light" : "dark", true);
     });
   }
 
@@ -116,7 +118,7 @@
     document.body.removeChild(area);
   }
 
-  var sectionIds = ["about", "research", "publications", "experience", "news"];
+  var sectionIds = ["about", "education", "research", "publications", "experience", "teaching", "news"];
   var navLinks = Array.prototype.slice.call(
     document.querySelectorAll('.site-nav a[href^="#"]')
   );

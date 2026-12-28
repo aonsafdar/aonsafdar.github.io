@@ -1,13 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aon Safdar — Computer Vision PhD Researcher, UCD</title>
   <meta name="description" content="Aon Safdar is a PhD researcher in computer vision at University College Dublin, studying how images become tokens and how attention works inside vision encoders and Vision Transformers.">
   <meta name="author" content="Aon Safdar">
-  <meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0d1413" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f4ef">
   <link rel="canonical" href="https://aonsafdar.github.io/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
@@ -31,8 +30,7 @@
     (function () {
       try {
         var stored = localStorage.getItem("theme");
-        var theme = stored || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-        document.documentElement.setAttribute("data-theme", theme);
+        document.documentElement.setAttribute("data-theme", stored === "dark" ? "dark" : "light");
       } catch (e) {
         document.documentElement.setAttribute("data-theme", "light");
       }
@@ -50,8 +48,9 @@
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
         <a href="#experience">Experience</a>
+        <a href="#teaching">Teaching</a>
         <a href="#news">News</a>
-        <a class="nav-external" href="https://aonsafdar.com" target="_blank" rel="noopener">3D Portfolio <span aria-hidden="true">↗</span></a>
+        <a href="cv/">CV</a>
       </nav>
       <div class="header-actions">
         <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
@@ -94,6 +93,27 @@
       </div>
     </section>
 
+    <section class="section" id="education">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Education</p>
+          <h2>Academic background</h2>
+        </header>
+        <div class="stack-list">
+          <article class="info-card">
+            <p class="card-index">2023 — 2027</p>
+            <h3>PhD in Computer Science, University College Dublin</h3>
+            <p>School of Computer Science, Dublin, Ireland. ML-Labs cohort 5, funded by Research Ireland (Grant 18/CRT/6183). Supervised by Dr Mohamed Saadeldin and Dr Shen Wang. Research on computer vision, Vision Transformer tokenization, and vision encoders.</p>
+          </article>
+          <article class="info-card">
+            <p class="card-index">2020 — 2022</p>
+            <h3>MS Computer Software Engineering, NUST</h3>
+            <p>National University of Sciences &amp; Technology, Islamabad, Pakistan. CGPA 4.00/4.00. Dean’s Merit Certificate. Thesis: <em>Deep Learning based Automated Target Detection and Localization in Thermal Infrared Video Imagery</em>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="research">
       <div class="wrap">
         <header class="section-head">
@@ -130,8 +150,8 @@
       <div class="wrap">
         <header class="section-head">
           <p class="kicker">Publications</p>
-          <h2>Selected papers</h2>
-          <p class="section-lead">Peer-reviewed conference papers, workshop papers, and posters from 2025 to 2027. Earlier work is listed on <a href="https://scholar.google.com/citations?user=jQq5jDkAAAAJ" target="_blank" rel="noopener">Google Scholar</a>.</p>
+          <h2>Papers</h2>
+          <p class="section-lead">Peer-reviewed conference papers, workshop papers, and posters. A fuller record is on <a href="https://scholar.google.com/citations?user=jQq5jDkAAAAJ" target="_blank" rel="noopener">Google Scholar</a> and the <a href="cv/">CV</a>.</p>
         </header>
 
         <div class="filters" role="toolbar" aria-label="Filter publications">
@@ -139,6 +159,7 @@
           <button type="button" class="filter" data-filter="vision" aria-pressed="false">Vision encoders</button>
           <button type="button" class="filter" data-filter="transfer" aria-pressed="false">Transfer</button>
           <button type="button" class="filter" data-filter="agents" aria-pressed="false">Research agents</button>
+          <button type="button" class="filter" data-filter="earlier" aria-pressed="false">Earlier work</button>
         </div>
 
         <ol class="pub-list">
@@ -250,7 +271,7 @@
           <li class="pub" data-tags="vision">
             <div class="pub-year">2025</div>
             <div class="pub-body">
-              <p class="venue-badge">MIRASOL workshop at MICCAI 2025 · Springer LNCS</p>
+              <p class="venue-badge">MICCAI 2025 · MIRASOL workshop · Springer LNCS</p>
               <h3><a href="https://aonsafdar.com/papers/comvit/" target="_blank" rel="noopener">CoMViT: An Efficient Vision Backbone for Supervised Classification in Medical Imaging</a></h3>
               <p class="authors">Aon Safdar and Mohamed Saadeldin</p>
               <p class="pub-links">
@@ -272,8 +293,8 @@
           <li class="pub" data-tags="vision">
             <div class="pub-year">2025</div>
             <div class="pub-body">
-              <p class="venue-badge">T4V workshop at CVPR 2025 · Extended paper at AICS 2025</p>
-              <h3><a href="https://aonsafdar.com/papers/cavit/" target="_blank" rel="noopener">CAViT: Channel-Aware Vision Transformers for Dynamic Feature Fusion</a></h3>
+              <p class="venue-badge">CVPR 2025 T4V workshop · AICS 2025</p>
+              <h3><a href="https://aonsafdar.com/papers/cavit/" target="_blank" rel="noopener">CA-ViT: Channel-Aware Vision Transformer for Dynamic Feature Fusion</a></h3>
               <p class="authors">Aon Safdar and Mohamed Saadeldin</p>
               <p class="pub-links">
                 <a href="https://aonsafdar.com/papers/cavit/" target="_blank" rel="noopener">Paper page</a>
@@ -284,6 +305,44 @@
   title     = {{CAViT}: Channel-Aware Vision Transformers for Dynamic Feature Fusion},
   booktitle = {CVPR Workshop on Transformers for Vision (T4V)},
   year      = {2025}
+}">Copy BibTeX</button>
+              </p>
+            </div>
+          </li>
+
+          <li class="pub" data-tags="earlier">
+            <div class="pub-year">2023</div>
+            <div class="pub-body">
+              <p class="venue-badge">IMVIP 2023 · Galway, Ireland</p>
+              <h3><a href="https://arxiv.org/abs/2507.11267" target="_blank" rel="noopener">YOLOatr: Deep Learning Based Automatic Target Detection and Localization in Thermal Infrared Imagery</a></h3>
+              <p class="authors">Aon Safdar, Muhammad Usman Akram, Muhammad Waseem Anwar, Muhammad Abdul Basit Malik, Mian Ibad Ali Shah and Farooque Azam</p>
+              <p class="pub-links">
+                <a href="https://arxiv.org/abs/2507.11267" target="_blank" rel="noopener">arXiv</a>
+                <a href="https://doi.org/10.5281/zenodo.8264062" target="_blank" rel="noopener">DOI</a>
+                <button type="button" class="copy-bib" data-bibtex="@inproceedings{safdar2023yoloatr,
+  author    = {Safdar, Aon and Akram, Muhammad Usman and Anwar, Muhammad Waseem and Malik, Muhammad Abdul Basit and Shah, Mian Ibad Ali and Azam, Farooque},
+  title     = {{YOLOatr}: Deep Learning Based Automatic Target Detection and Localization in Thermal Infrared Imagery},
+  booktitle = {Irish Machine Vision and Image Processing Conference (IMVIP)},
+  year      = {2023}
+}">Copy BibTeX</button>
+              </p>
+            </div>
+          </li>
+
+          <li class="pub" data-tags="earlier">
+            <div class="pub-year">2022</div>
+            <div class="pub-body">
+              <p class="venue-badge">MODELS 2022 · Canada</p>
+              <h3><a href="https://doi.org/10.1145/3550355.3552453" target="_blank" rel="noopener">MoDLF: A Model-Driven Deep Learning Framework for Autonomous Vehicle Perception (AVP)</a></h3>
+              <p class="authors">Aon Safdar, Farooque Azam, Muhammad Waseem Anwar, Muhammad Usman Akram and Yawar Rasheed</p>
+              <p class="pub-links">
+                <a href="https://doi.org/10.1145/3550355.3552453" target="_blank" rel="noopener">DOI</a>
+                <button type="button" class="copy-bib" data-bibtex="@inproceedings{safdar2022modlf,
+  author    = {Safdar, Aon and Azam, Farooque and Anwar, Muhammad Waseem and Akram, Muhammad Usman and Rasheed, Yawar},
+  title     = {{MoDLF}: A Model-Driven Deep Learning Framework for Autonomous Vehicle Perception ({AVP})},
+  booktitle = {Proceedings of the 25th International Conference on Model Driven Engineering Languages and Systems (MODELS)},
+  year      = {2022},
+  doi       = {10.1145/3550355.3552453}
 }">Copy BibTeX</button>
               </p>
             </div>
@@ -374,6 +433,37 @@
       </div>
     </section>
 
+    <section class="section" id="teaching">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Teaching</p>
+          <h2>Teaching and academic activities</h2>
+        </header>
+        <div class="stack-list">
+          <article class="info-card">
+            <p class="card-index">2026</p>
+            <h3>Organising Committee Member</h3>
+            <p>METIS Workshop at MICCAI 2026, Strasbourg, France.</p>
+          </article>
+          <article class="info-card">
+            <p class="card-index">Sep 2025 — Present</p>
+            <h3>Demonstrator, School of Computer Science, University College Dublin</h3>
+            <p>Software Engineering and Multiparadigm Programming.</p>
+          </article>
+          <article class="info-card">
+            <p class="card-index">Sep 2024 — Dec 2024</p>
+            <h3>Teaching Assistant, Beijing University of Technology</h3>
+            <p>Data Structures &amp; Algorithms, Mobile Application Development, and Computer Graphics.</p>
+          </article>
+          <article class="info-card">
+            <p class="card-index">Aug 2022 — Aug 2023</p>
+            <h3>Program Coordinator (MS) and Faculty, NUST, Islamabad</h3>
+            <p>Coordinated 6 MS programs. Module coordinator for Computer Graphics and Communication Skills.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="news">
       <div class="wrap">
         <header class="section-head">
@@ -403,7 +493,7 @@
           </li>
           <li>
             <time datetime="2025">2025</time>
-            <p>CAViT presented at the T4V workshop at CVPR 2025, with an extended paper at AICS 2025.</p>
+            <p>CA-ViT presented at the T4V workshop at CVPR 2025, with an extended paper at AICS 2025.</p>
           </li>
         </ol>
       </div>
@@ -416,6 +506,8 @@
       <p>Doctoral research supported by ML-Labs and Research Ireland, Grant 18/CRT/6183.</p>
       <p>
         <a href="mailto:aon.safdar@ucdconnect.ie">aon.safdar@ucdconnect.ie</a>
+        ·
+        <a href="cv/">CV</a>
         ·
         <a href="https://aonsafdar.com" target="_blank" rel="noopener">aonsafdar.com</a>
         ·
